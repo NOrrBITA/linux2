@@ -1,0 +1,17 @@
+Classification complete.
+Results saved to vowels.txt, consonants.txt, and mixed.txt.
+
+Contents of vowels.txt:
+Area
+I
+Eye
+
+Contents of consonants.txt:
+Fly
+Sky
+By
+
+Contents of mixed.txt:
+Linux
+Script
+Task

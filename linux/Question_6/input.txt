@@ -1,0 +1,4 @@
+Linux is a powerful kernel.
+Shell scripting makes automation easy.
+Learning Linux is fun and useful.
+Automation is key.

@@ -1,0 +1,4 @@
+Longest word: automation
+Shortest word: a
+Average word length: 5.42857
+Total number of unique words: 16

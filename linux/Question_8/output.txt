@@ -1,0 +1,5 @@
+Script PID: 1245
+Moving report.pdf - PID: 1246
+Moving photo.jpg - PID: 1247
+Moving data.csv - PID: 1248
+All background move operations completed.

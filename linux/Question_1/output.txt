@@ -1,0 +1,6 @@
+(When running with a file)
+ 10  50 300 myfile.txt
+
+(When running with a directory)
+Total files: 5
+Total .txt files: 2

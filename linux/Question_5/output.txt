@@ -1,0 +1,12 @@
+Files present only in dirA:
+notes.txt
+script_v1.sh
+
+Files present only in dirB:
+backup.zip
+readme.md
+
+Checking common files for content matches:
+data.csv: Contents match
+config.cfg: Contents differ
+image.png: Contents match

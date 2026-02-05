@@ -1,0 +1,11 @@
+Students who passed in ALL subjects:
+Amit
+Pooja
+
+Students who failed in exactly ONE subject:
+Sita
+Kiran
+
+Summary:
+Passed all: 2
+Failed in one: 2

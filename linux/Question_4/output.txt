@@ -1,0 +1,13 @@
+Email processing complete.
+Valid emails saved to valid.txt (duplicates removed).
+Invalid emails saved to invalid.txt.
+
+Contents of valid.txt:
+12345@domain.com
+admin@company.com
+user123@gmail.com
+
+Contents of invalid.txt:
+invalid-email@com
+test.user@site.com
+wrong@format@info.com

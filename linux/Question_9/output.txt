@@ -1,0 +1,7 @@
+Child process 1 (PID: 2045) started.
+Child process 2 (PID: 2046) started.
+Child process 3 (PID: 2047) started.
+Parent cleaned up child with PID: 2045
+Parent cleaned up child with PID: 2046
+Parent cleaned up child with PID: 2047
+All children cleaned up. No zombies remaining.
